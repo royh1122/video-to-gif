@@ -1,0 +1,29 @@
+# Video to GIF Converter - Requirements
+# 
+# This file lists all Python dependencies needed for the video2gif converter.
+# Install with: pip install -r requirements.txt
+
+# No additional Python packages required beyond standard library
+# The tool uses only built-in modules:
+# - argparse (command-line interface)
+# - subprocess (FFmpeg integration)
+# - pathlib (file path handling)
+# - json (video metadata parsing)
+# - glob (file pattern matching)
+# - os, sys, time (system operations)
+
+# External dependency (must be installed separately):
+# - FFmpeg (media processing toolkit)
+#   Ubuntu/Debian: sudo apt install ffmpeg
+#   macOS: brew install ffmpeg
+#   Windows: Download from https://ffmpeg.org/
+#   Or use conda: conda install ffmpeg
+
+# Optional but recommended for enhanced terminal output:
+tqdm>=4.60.0  # Progress bars (if you want to add progress bar support)
+colorama>=0.4.4  # Colored terminal output (cross-platform)
+
+# Development dependencies (optional):
+# pytest>=6.0  # For unit testing
+# black>=21.0  # Code formatting
+# flake8>=3.8  # Code linting

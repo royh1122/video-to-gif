@@ -1,0 +1,7 @@
+[project]
+name = "video-to-gif"
+version = "0.1.0"
+description = "Convert videos to GIFs with proper aspect ratio handling and rotation support"
+readme = "README.md"
+requires-python = ">=3.6"
+dependencies = []
